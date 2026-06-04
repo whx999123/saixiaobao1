@@ -1,0 +1,14 @@
+[
+  {
+    "pos": 39524,
+    "tag": "<script src=\"https://cdn.jsdelivr.net/npm/mammoth@1.6.0/mammoth.browser.min.js\" defer>",
+    "hasEnd": true,
+    "endPos": 39610
+  },
+  {
+    "pos": 39622,
+    "tag": "<script>",
+    "hasEnd": true,
+    "endPos": 51017
+  }
+]
